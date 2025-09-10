@@ -22,4 +22,9 @@ class Solution(object):
 
             i -= 1
             j -= 1
+
+        if carry:
+            res.append(str(carry))
+
+        return "".join(reversed(res))
         
