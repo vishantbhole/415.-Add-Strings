@@ -10,3 +10,16 @@ class Solution(object):
         j = len(num2) - 1
         carry = 0
         res =[]
+        while i >= 0 or j >= 0:
+            cur_i = int(num1[i]) if i >= 0 else 0
+            cur_j = int(num2[j]) if j >= 0 else 0
+
+            sum = carry + cur_i + cur_j
+
+            res.append(str(sum % 10))
+
+            carry = sum // 10
+
+            i -= 1
+            j -= 1
+        
