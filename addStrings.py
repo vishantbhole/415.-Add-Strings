@@ -22,4 +22,15 @@ class Solution(object):
 
             i -= 1
             j -= 1
-        
+
+        if carry:
+            res.append(str(carry))
+
+        return "".join(reversed(res))
+
+
+if __name__ == "__main__":
+    sol = Solution()
+    num1 = "11"
+    num2 = "123"
+    print("Output is : ", sol.addStrings(num1,num2))
